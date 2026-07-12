@@ -1,0 +1,6 @@
+d = np.linalg.det(A)
+
+x = np.linalg.solve(A, b)
+print(f"Solution: {x}")
+
+A_system = np.hstack((A, b.reshape((2, 1))))
