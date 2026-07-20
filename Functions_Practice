@@ -1,0 +1,23 @@
+import numpy as np
+
+def f_eg(x):
+    return np.sin(x)+(0.5)*x
+
+def df_eg(x):
+    return np.cos(x)+0.5
+
+def gradient_descent(x,a,n,df):
+    for _ in range(n):
+        x=x+a*df(x)
+    return x
+
+y=2
+a=0.01
+n=100000
+
+result = gradient_descent(y, a, n, df_eg)
+
+print(result)
+
+
+
