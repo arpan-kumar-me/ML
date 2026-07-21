@@ -18,3 +18,14 @@
 
 - OverFitting : Too Complicated
 - Underfitting : Too Simple
+
+## KNN
+
+### Merits
+
+- Easy
+
+### Demerits
+
+- Slow for Large Data
+- Degrades on Sparse Data
