@@ -1,0 +1,6 @@
+import numpy as np
+from scipy.sparse import csr_matrix
+
+arr1=np.array(([1,0,0,0],[1,1,0,0],[0,0,0,0]))
+
+print(csr_matrix(arr1).data)
