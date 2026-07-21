@@ -1,0 +1,15 @@
+import matplotlib.pyplot as plt
+import numpy as np
+
+arr1=np.arange(0,10,0.1)
+value=np.sin(arr1)
+
+
+plt.figure(figsize=(100,100))
+
+plt.xlabel('x')
+plt.ylabel('sin(x)')
+plt.title("Sin Graph")
+plt.legend()
+plt.plot(value, label='Sin')
+plt.show()
