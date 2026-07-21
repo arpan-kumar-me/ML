@@ -1,0 +1,6 @@
+import pandas as pd
+from IPython.display import display
+
+df1=pd.DataFrame({'Name':["Arpan","Arnav","Vinod"],'Class':[1,2,3]})
+
+display(df1)
