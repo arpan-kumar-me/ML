@@ -29,3 +29,7 @@
 
 - Slow for Large Data
 - Degrades on Sparse Data
+
+## Linear Models
+
+- Linear Regressions (Ordinary Least Squares)
