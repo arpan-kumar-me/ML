@@ -33,3 +33,9 @@
 ## Linear Models
 
 - Linear Regressions (Ordinary Least Squares)
+
+- Ridge Regression
+ 
+ - More restricted model to avoid overfit
+ - Simplicity > Performance on training dataset
+ - With enough training data, regularization becomes less important, i.e, Linear = Ridge
