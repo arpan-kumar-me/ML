@@ -61,7 +61,8 @@
 - LogisticRegression
 
  - L2 Regularization
- - More C ==> Less Regularization
+ - More C ==> Less Regularization ==> More Complex Model
+ - Less C ==> More Regularization ==> Simpler Model ==> Most Coeff. 0 
 
 
 
