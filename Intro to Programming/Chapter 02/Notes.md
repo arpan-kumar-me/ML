@@ -32,10 +32,39 @@
 
 ## Linear Models
 
-- Linear Regressions (Ordinary Least Squares)
+### Linear Regressions (Ordinary Least Squares)
 
 - Ridge Regression
  
  - More restricted model to avoid overfit
+ - Penalty on L2
  - Simplicity > Performance on training dataset
  - With enough training data, regularization becomes less important, i.e, Linear = Ridge
+
+- Lasso
+
+ - To regularize linear regression
+ - Penalty on L1
+ - Tend to make many weights zero, i.e, considers fewer features
+ - aplha >> = less features
+ - alpha << = more features
+
+ - Ridge > Lasso
+
+- ElasticNet
+
+ - Lasso + Ridge
+ - Penalty on L1 and L2
+
+### Linear Classification 
+
+- LogisticRegression
+
+ - L2 Regularization
+ - More C ==> Less Regularization
+
+
+
+- LinearSVC
+
+ - L2 Regularization
