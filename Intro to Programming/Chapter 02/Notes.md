@@ -80,7 +80,7 @@
 
 - Coefficients maybe hard to interpret
 
-### Naive Bayes Classifiers
+## Naive Bayes Classifiers
 
  - Faster but sligthly worse generalization
  - Data Point is compared to stats for each class and best match is predicted.
@@ -98,3 +98,55 @@
  - Count Data
  - Text Data Classification
  - Average value
+
+## Decision Trees
+
+- To control overfitting
+  - pre-pruning
+        - Stopping tree early
+          - max_depth
+          - max_leaf_nodes
+          - min_samples_leaf
+  - post-pruning
+        Removing small nodes later
+
+- Feature Importance
+  - 0 means not used at all
+  - 1 means perfectly predicts the target
+
+- Decision Tree Regressor cannot extrapolate, i.e, make predictions outside the training range 
+
+### Ensembles
+
+ Ensembles are methods that combine multiple ML Models to create powerful models.
+
+- Random Forests
+  - Collection of Decision Trees each being slightly different from otherNivo (Girls Only)
+  - It is time-consuming
+  - Do not perform well on very high dimension sparse data
+
+
+- Gradient Boosted Regression 
+  - Every tree corrects the mistake of previous tree
+  - More learning rate --> stronger correction
+  - max_depth, learning_rate
+  - requires careful tuning
+  - increasing n_estimators --> more complex --> overfitting
+  - max_depth is kept low and generally less than 5
+
+
+## Kerelized Support Vector Machines
+
+- Polynomial Kernel
+- Radial Basis Function Kernel
+
+- SVM Learns how important each datatype is 
+- The ones that lie on border between the classes and help define decision boundary are called support vectors.
+- svm.support_vectors_
+
+- gamma parameter : inverse of width of gaussian kernel
+  - Determines how far the influence of a single training example reaches
+  - High Value --> Limited Reach --> More Complex
+
+- C parameter : Regularisation parameter
+- Limits the importance of each point
